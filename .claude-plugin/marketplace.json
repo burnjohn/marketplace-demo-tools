@@ -1,0 +1,12 @@
+{
+  "name": "team-tools",
+  "description": "Навчальний приклад: каталог плагінів команди",
+  "owner": { "name": "Команда внутрішніх інструментів" },
+  "plugins": [
+    {
+      "name": "spec-tools",
+      "source": "./plugins/spec-tools",
+      "description": "Спека перед кодом: скіл-інтерв'ю Spec Creator"
+    }
+  ]
+}
